@@ -1,74 +1,196 @@
-# Nexus NeuroMorphSim
-
-**Accounting and Finance Professional Exams Comparison System**
-
-A Streamlit decision-support app to explore qualifications (CA India, CMA India, CS India, ACCA, US CMA, US CPA, CFA, CIA, CIMA/CGMA, FRM), compare 2-4 options, check eligibility guidance, run an explainable Best Fit ranking, estimate fees, plan study time, explore syllabus topics and career roles, and save a local shortlist.
-
-It is **not** an admissions authority, licensing body or financial adviser. Bundled fees, durations and study hours are **illustrative estimates** dated 2026-12-26, clearly labelled in the UI. Verify current fees, eligibility, exemptions and exam dates on the official awarding-body site linked for each course. A dated, sourced snapshot of some exam dates, pass rates and US pay is in data/insights.json; it does not update itself. Eligibility rules and fee ranges are simplified and not verified.
-
-## Quick start
-
-Install Python 3.11 or newer (internet is needed the first time).
-
-- Windows: double-click `run_windows.bat`
-- Mac/Linux: run `sh run_mac_linux.sh`
-
-## Run manually
-
+<div align="center">
+ 
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,50:22D3EE,100:8B5CF6&height=200&section=header&text=Nexus%20NeuroMorphSim&fontSize=46&fontColor=ffffff&animation=fadeIn)
+ 
+![typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Compare+Accounting+%26+Finance+Exams;CA+%7C+CMA+%7C+CS+%7C+ACCA+%7C+CPA+%7C+CFA;Plan+your+study.+Estimate+your+cost.;Choose+with+clear+reasons.)
+ 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![License_MIT](https://img.shields.io/badge/License_MIT-22D3EE?style=for-the-badge&logo=opensourceinitiative&logoColor=white)
+ 
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Nandishbc2003/Accounting-and-finance-professional-exams-comparison-system-3.0)
+ 
+</div>
+ 
+---
+ 
+## 📑 Contents
+ 
+[About](#-about) · [Who it helps](#-who-it-helps) · [Qualifications](#-qualifications) · [40 features](#-40-features) · [Tech](#-built-with) · [How it works](#-how-it-works) · [Quick start](#-quick-start) · [Structure](#-project-structure) · [Data notes](#-data-notes) · [Roadmap](#-roadmap)
+ 
+## 🌟 About
+ 
+An **Accounting and Finance Professional Exams Comparison System**. Explore qualifications, compare them side by side, estimate cost and study time, and save your shortlist.
+ 
+## 🎯 Who it helps
+ 
+| 🎓 Students | 👔 Professionals | 🔄 Career changers |
+|---|---|---|
+| Find a first qualification | Add a specialisation | See entry routes and roles |
+ 
+## 🏅 Qualifications
+ 
+| Area | Courses |
+|---|---|
+| 📒 Accounting | CA India · ACCA · US CPA |
+| 📊 Management accounting | CMA India · US CMA · CIMA/CGMA |
+| 🏛️ Governance and audit | CS India · CIA |
+| 📈 Investment and risk | CFA · FRM |
+ 
+## ✨ 40 features
+ 
+### 🏠 Dashboard
+ 
+| # | Feature |
+|---|---|
+| 1 | ✅ Overview dashboard |
+| 2 | ✅ Summary counters |
+| 3 | ✅ Chart by category |
+| 4 | ✅ Chart by jurisdiction |
+| 5 | ✅ Featured qualifications |
+| 6 | ✅ Recently viewed courses |
+ 
+### 🔎 Discover
+ 
+| # | Feature |
+|---|---|
+| 7 | ✅ 10 qualifications |
+| 8 | ✅ Short-name search (CA, CPA) |
+| 9 | ✅ Category filter |
+| 10 | ✅ Jurisdiction filter |
+| 11 | ✅ Awarding body filter |
+| 12 | ✅ Target role filter |
+| 13 | ✅ Study mode filter |
+| 14 | ✅ Budget filter |
+| 15 | ✅ Grid and list views |
+| 16 | ✅ Course profiles with tabs |
+| 17 | ✅ Official website links |
+ 
+### ⚖️ Compare and decide
+ 
+| # | Feature |
+|---|---|
+| 18 | ✅ Compare 2 to 4 courses |
+| 19 | ✅ Cost and study-hour charts |
+| 20 | ✅ Comparison CSV download |
+| 21 | ✅ Basic eligibility check |
+| 22 | ✅ Ranked recommendations |
+| 23 | ✅ 5 ready-made presets |
+| 24 | ✅ Adjustable weights |
+| 25 | ✅ Reasons and data coverage |
+| 26 | ✅ Budget sensitivity check |
+ 
+### 💼 Careers and money
+ 
+| # | Feature |
+|---|---|
+| 27 | ✅ 9 career roles |
+| 28 | ✅ Skills table |
+| 29 | ✅ Fee calculator |
+| 30 | ✅ INR to USD at your rate |
+| 31 | ✅ Fee CSV download |
+ 
+### 📚 Study
+ 
+| # | Feature |
+|---|---|
+| 32 | ✅ Syllabus topic search |
+| 33 | ✅ Topic coverage comparison |
+| 34 | ✅ Study planner |
+| 35 | ✅ Calendar (.ics) download |
+| 36 | ✅ Study plan CSV download |
+ 
+### 💾 Workspace and data
+ 
+| # | Feature |
+|---|---|
+| 37 | ✅ Saved shortlist |
+| 38 | ✅ Shortlist export (CSV, JSON) |
+| 39 | ✅ Exam, pass rate and pay snapshot |
+| 40 | ✅ Data sources and validation |
+ 
+## 🛠 Built with
+ 
+| Language / tool | Used for |
+|---|---|
+| 🐍 Python | App logic, scoring, planner |
+| 🎈 Streamlit | User interface |
+| 🐼 pandas | Tables and CSV files |
+| 📊 Plotly | Charts |
+| 🗄️ SQLite | Saved shortlist |
+| 🎨 HTML and CSS | Cards, theme, animation |
+| 🧾 JSON | Course data |
+| ⚙️ TOML | Theme settings |
+| 🖥️ Shell and Batch | One-click launchers |
+| 🐳 Docker | Container setup |
+ 
+## 🧠 How it works
+ 
+```mermaid
+flowchart LR
+    A[👤 You] --> B[🎈 Streamlit screens]
+    B --> C[⚙️ Services and scoring]
+    C --> D[(🧾 JSON data)]
+    C --> E[(🗄️ SQLite shortlist)]
+    C --> F[📊 Charts and downloads]
+```
+ 
+**Scoring:** `total = sum(score × weight) / sum(active weights)`, using budget, time, role, location and flexibility.
+ 
+## 🚀 Quick start
+ 
+**Codespaces or any terminal**
+ 
 ```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate   |   macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-No API keys or internet access are needed for bundled data. Saved workspace and recently viewed are stored in local SQLite at `data/local.db` (created on first run, git-ignored).
-
-## Deploy
-
-- **Streamlit Community Cloud:** push this folder to GitHub, create an app with main file `app.py`. Note: local SQLite on ephemeral hosts may reset; use Export shortlist in Saved Workspace.
-- **Docker:** `docker build -t nexus . && docker run -p 8501:8501 nexus`
-
-## Tests
-
-```bash
-python -m pytest -q
-# or without pytest installed, the test functions are plain asserts importable by any runner
+ 
+**Windows:** double-click `run_windows.bat`  
+**Mac or Linux:** `sh run_mac_linux.sh`  
+**Docker:** `docker build -t nexus . && docker run -p 8501:8501 nexus`
+ 
+**Tests:** `pip install pytest`, then `python -m pytest -q`
+ 
+## 📂 Project structure
+ 
+```text
+📦 project
+├── 🚀 app.py            start here
+├── 🧩 components/       screens and cards
+├── ⚙️ core/             scoring, eligibility, validation
+├── 🔧 services/         catalogue, fees, planner
+├── 🗄️ repositories/     SQLite storage
+├── 🧾 data/             courses, roles, syllabus, sources
+├── 🎨 assets/           styles and logo
+└── 🧪 tests/            unit tests
 ```
-
-## Project tree
-
-```
-app.py                  Single launch entry point + sidebar navigation
-components/ui.py        CSS loading, hero, metrics, course cards (escaped HTML)
-components/sections.py  All page renderers
-core/scoring.py         Transparent weighted scoring + ranking
-core/eligibility.py     Rule-based eligibility guidance
-core/validation.py      Catalogue validation
-core/models.py          Course dataclass
-services/catalogue.py   JSON loading, search, deterministic filters
-services/fees.py        Fee estimate + currency conversion
-services/planner.py     Study plan + .ics export
-repositories/db.py      SQLite saved/recent store
-data/*.json             Bundled catalogue, roles, syllabus summaries, sources
-assets/styles.css       Nexus navy/cyan/violet theme, reduced-motion support
-assets/logo.svg         Original logo mark
-tests/test_core.py      Unit tests
-.streamlit/config.toml  Theme/server config
-```
-
-## Scoring methodology
-
-`total = sum(normalized score x weight) / sum(active weights)`. Criteria: budget fit, time (shorter is better), role relevance, geography preference, study-mode flexibility. Missing criteria are excluded and coverage is displayed. Eligibility is assessed separately from preference score. Weights are user-adjustable; a sensitivity check shows the effect of raising budget weight.
-
-## JavaScript / components note
-
-Essential interactions use native Streamlit widgets (reliable across reruns, no fragile DOM selectors). Animation is CSS-only with `prefers-reduced-motion` support. No remote scripts, no eval, user text is escaped before HTML rendering, and `unsafe_allow_html` is restricted to trusted templates in `components/ui.py`.
-
-## Data and sources
-
-Official awarding-body homepages are bundled in `data/sources.json` with publisher and retrieval date. Syllabus entries are concise original summaries, not copied syllabi. To update data, edit `data/courses.json` (keep `data_status` honest), then run tests; validation checks required fields and cost ranges.
-
-## License
-
-MIT. Logo and styles are original to this project. No stock photos are bundled, so no photo attribution is required; the hero uses CSS gradients as the visual fallback by design.
+ 
+## ⚠️ Data notes
+ 
+> [!IMPORTANT]
+> Fees, duration and study hours are **rough estimates**, and eligibility rules are **simplified**. Exam dates, pass rates and pay are a partial snapshot taken on **26 December 2026**, partly from news and trade sites. Check the official awarding body before deciding.
+ 
+## 🗺 Roadmap
+ 
+- [ ] 🧭 Step-by-step course finder
+- [ ] 🔁 Exemptions explorer
+- [ ] 📅 More exam dates and pass rates
+- [ ] 💰 India salary data
+- [ ] 🔐 User login
+- [ ] ☀️ Light theme
+ 
+## 🤝 Contributing
+ 
+Found a wrong fee or date? Open an **Issue** with the official link.
+ 
+## 📜 License
+ 
+MIT. See [LICENSE](LICENSE).
+ 
+<div align="center">
+ 
+### ⭐ If this helped you, give the project a star! ⭐
+ 
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=110&section=footer)
+ 
+</div>
+ 
