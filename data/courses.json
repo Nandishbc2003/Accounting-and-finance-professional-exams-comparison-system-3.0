@@ -1,0 +1,410 @@
+[
+  {
+    "id": "ca-india",
+    "abbr": "CA India",
+    "name": "Chartered Accountancy",
+    "body": "ICAI",
+    "jurisdiction": "India",
+    "category": "Accounting",
+    "credential": "Professional accounting qualification",
+    "aliases": [
+      "CA",
+      "chartered accountant"
+    ],
+    "entry": "Foundation after Class 12, or direct entry for some graduates",
+    "levels": [
+      "Foundation",
+      "Intermediate",
+      "Final",
+      "Practical training"
+    ],
+    "desc": "Professional accounting qualification from ICAI, in the accounting area.",
+    "duration_min": 4,
+    "duration_max": 5,
+    "study_hours": 3000,
+    "cost_inr_low": 250000,
+    "cost_inr_high": 500000,
+    "papers": "Varies by stage",
+    "roles": [
+      "Accountant",
+      "Auditor",
+      "Tax Associate",
+      "Management Accountant",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.icai.org/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "cma-india",
+    "abbr": "CMA India",
+    "name": "Cost and Management Accountancy",
+    "body": "ICMAI",
+    "jurisdiction": "India",
+    "category": "Management accounting",
+    "credential": "Professional accounting qualification",
+    "aliases": [
+      "CMA",
+      "cost accountant"
+    ],
+    "entry": "Foundation after school, or graduate entry",
+    "levels": [
+      "Foundation",
+      "Intermediate",
+      "Final",
+      "Practical training"
+    ],
+    "desc": "Professional accounting qualification from ICMAI, in the management accounting area.",
+    "duration_min": 3,
+    "duration_max": 4,
+    "study_hours": 2000,
+    "cost_inr_low": 80000,
+    "cost_inr_high": 200000,
+    "papers": "Varies by stage",
+    "roles": [
+      "Accountant",
+      "Management Accountant",
+      "Financial Analyst",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://icmai.in/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "cs-india",
+    "abbr": "CS India",
+    "name": "Company Secretaryship",
+    "body": "ICSI",
+    "jurisdiction": "India",
+    "category": "Governance",
+    "credential": "Professional governance qualification",
+    "aliases": [
+      "CS",
+      "company secretary"
+    ],
+    "entry": "CSEET after Class 12, with some exemptions",
+    "levels": [
+      "CSEET",
+      "Executive",
+      "Professional",
+      "Training"
+    ],
+    "desc": "Professional governance qualification from ICSI, in the governance area.",
+    "duration_min": 3,
+    "duration_max": 4,
+    "study_hours": 1800,
+    "cost_inr_low": 80000,
+    "cost_inr_high": 200000,
+    "papers": "Varies by stage",
+    "roles": [
+      "Compliance Specialist",
+      "Tax Associate"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.icsi.edu/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "acca",
+    "abbr": "ACCA",
+    "name": "Chartered Certified Accountant",
+    "body": "ACCA",
+    "jurisdiction": "International",
+    "category": "Accounting",
+    "credential": "Professional accounting qualification",
+    "aliases": [
+      "chartered certified accountant"
+    ],
+    "entry": "Flexible entry; exemptions depend on prior study",
+    "levels": [
+      "Applied Knowledge",
+      "Applied Skills",
+      "Strategic Professional",
+      "PER"
+    ],
+    "desc": "Professional accounting qualification from ACCA, in the accounting area.",
+    "duration_min": 2,
+    "duration_max": 4,
+    "study_hours": 2200,
+    "cost_inr_low": 250000,
+    "cost_inr_high": 600000,
+    "papers": "Up to 13 exams",
+    "roles": [
+      "Accountant",
+      "Auditor",
+      "Tax Associate",
+      "Management Accountant",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.accaglobal.com/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "us-cma",
+    "abbr": "US CMA",
+    "name": "Certified Management Accountant",
+    "body": "IMA",
+    "jurisdiction": "United States",
+    "category": "Management accounting",
+    "credential": "Professional certification",
+    "aliases": [
+      "CMA USA",
+      "certified management accountant"
+    ],
+    "entry": "Degree or approved certification, plus experience, for certification",
+    "levels": [
+      "Part 1",
+      "Part 2",
+      "Experience requirement"
+    ],
+    "desc": "Professional certification from IMA, in the management accounting area.",
+    "duration_min": 1,
+    "duration_max": 2,
+    "study_hours": 900,
+    "cost_inr_low": 150000,
+    "cost_inr_high": 300000,
+    "papers": "2 parts",
+    "roles": [
+      "Accountant",
+      "Management Accountant",
+      "Financial Analyst",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.imanet.org/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "us-cpa",
+    "abbr": "US CPA",
+    "name": "Certified Public Accountant",
+    "body": "AICPA / NASBA / State Boards",
+    "jurisdiction": "United States",
+    "category": "Accounting",
+    "credential": "State licence",
+    "aliases": [
+      "CPA",
+      "certified public accountant"
+    ],
+    "entry": "State-specific education requirements",
+    "levels": [
+      "Core sections",
+      "Discipline section",
+      "Licensure experience/ethics"
+    ],
+    "desc": "State licence from AICPA / NASBA / State Boards, in the accounting area.",
+    "duration_min": 1,
+    "duration_max": 2,
+    "study_hours": 1500,
+    "cost_inr_low": 300000,
+    "cost_inr_high": 600000,
+    "papers": "3 core + 1 discipline",
+    "roles": [
+      "Accountant",
+      "Auditor",
+      "Tax Associate",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.aicpa-cima.com/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "cfa",
+    "abbr": "CFA",
+    "name": "Chartered Financial Analyst",
+    "body": "CFA Institute",
+    "jurisdiction": "International",
+    "category": "Investment",
+    "credential": "Professional charter",
+    "aliases": [
+      "chartered financial analyst"
+    ],
+    "entry": "Degree route, final-year study or qualifying experience",
+    "levels": [
+      "Level I",
+      "Level II",
+      "Level III",
+      "Work experience"
+    ],
+    "desc": "Professional charter from CFA Institute, in the investment area.",
+    "duration_min": 2,
+    "duration_max": 4,
+    "study_hours": 900,
+    "cost_inr_low": 250000,
+    "cost_inr_high": 500000,
+    "papers": "3 levels",
+    "roles": [
+      "Financial Analyst",
+      "Risk Analyst",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.cfainstitute.org/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "cia",
+    "abbr": "CIA",
+    "name": "Certified Internal Auditor",
+    "body": "IIA",
+    "jurisdiction": "International",
+    "category": "Audit",
+    "credential": "Professional certification",
+    "aliases": [
+      "certified internal auditor"
+    ],
+    "entry": "Education and experience routes vary",
+    "levels": [
+      "Part 1",
+      "Part 2",
+      "Part 3"
+    ],
+    "desc": "Professional certification from IIA, in the audit area.",
+    "duration_min": 1,
+    "duration_max": 2,
+    "study_hours": 450,
+    "cost_inr_low": 100000,
+    "cost_inr_high": 250000,
+    "papers": "3 parts",
+    "roles": [
+      "Auditor",
+      "Internal Auditor",
+      "Compliance Specialist",
+      "Risk Analyst"
+    ],
+    "modes": [
+      "Self study",
+      "Online"
+    ],
+    "url": "https://www.theiia.org/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "cima",
+    "abbr": "CIMA/CGMA",
+    "name": "Chartered Global Management Accountant",
+    "body": "AICPA & CIMA",
+    "jurisdiction": "International",
+    "category": "Management accounting",
+    "credential": "Professional accounting qualification",
+    "aliases": [
+      "CIMA",
+      "CGMA"
+    ],
+    "entry": "Certificate level or exemption-based entry",
+    "levels": [
+      "Certificate",
+      "Operational",
+      "Management",
+      "Strategic",
+      "PER"
+    ],
+    "desc": "Professional accounting qualification from AICPA & CIMA, in the management accounting area.",
+    "duration_min": 2,
+    "duration_max": 4,
+    "study_hours": 1800,
+    "cost_inr_low": 200000,
+    "cost_inr_high": 500000,
+    "papers": "Varies by level",
+    "roles": [
+      "Accountant",
+      "Management Accountant",
+      "Financial Analyst",
+      "Finance Manager"
+    ],
+    "modes": [
+      "Self study",
+      "Online",
+      "Coaching"
+    ],
+    "url": "https://www.aicpa-cima.com/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  },
+  {
+    "id": "frm",
+    "abbr": "FRM",
+    "name": "Financial Risk Manager",
+    "body": "GARP",
+    "jurisdiction": "International",
+    "category": "Risk",
+    "credential": "Professional certification",
+    "aliases": [
+      "financial risk manager"
+    ],
+    "entry": "No degree assumed for exams; experience needed for certification",
+    "levels": [
+      "Part I",
+      "Part II",
+      "Work experience"
+    ],
+    "desc": "Professional certification from GARP, in the risk area.",
+    "duration_min": 1,
+    "duration_max": 3,
+    "study_hours": 500,
+    "cost_inr_low": 150000,
+    "cost_inr_high": 300000,
+    "papers": "2 parts",
+    "roles": [
+      "Risk Analyst",
+      "Financial Analyst"
+    ],
+    "modes": [
+      "Self study",
+      "Online"
+    ],
+    "url": "https://www.garp.org/",
+    "recognition": "Recognition and practice rights vary by jurisdiction. Membership or a licence may need extra steps.",
+    "data_status": "Illustrative estimate, not verified",
+    "verified_date": "Not verified against official site"
+  }
+]

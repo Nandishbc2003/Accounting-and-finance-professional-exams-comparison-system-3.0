@@ -1,0 +1,82 @@
+[
+  {
+    "course": "CA India",
+    "publisher": "Institute of Chartered Accountants of India (ICAI)",
+    "url": "https://www.icai.org/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "CMA India",
+    "publisher": "Institute of Cost Accountants of India (ICMAI)",
+    "url": "https://icmai.in/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "CS India",
+    "publisher": "Institute of Company Secretaries of India (ICSI)",
+    "url": "https://www.icsi.edu/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "ACCA",
+    "publisher": "Association of Chartered Certified Accountants",
+    "url": "https://www.accaglobal.com/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "US CMA",
+    "publisher": "Institute of Management Accountants (IMA)",
+    "url": "https://www.imanet.org/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "US CPA",
+    "publisher": "AICPA / NASBA / State Boards of Accountancy",
+    "url": "https://www.aicpa-cima.com/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "CFA",
+    "publisher": "CFA Institute",
+    "url": "https://www.cfainstitute.org/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "CIA",
+    "publisher": "The Institute of Internal Auditors (IIA)",
+    "url": "https://www.theiia.org/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "CIMA/CGMA",
+    "publisher": "Chartered Institute of Management Accountants (AICPA & CIMA)",
+    "url": "https://www.aicpa-cima.com/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  },
+  {
+    "course": "FRM",
+    "publisher": "Global Association of Risk Professionals (GARP)",
+    "url": "https://www.garp.org/",
+    "retrieval_date": "2026-12-26",
+    "coverage": "Identity, awarding body and official entry point; fees/dates must be re-verified on site",
+    "status": "Official link bundled; numeric estimates illustrative"
+  }
+]

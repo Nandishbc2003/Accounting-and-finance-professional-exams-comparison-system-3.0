@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Accountant",
+    "description": "Records, reporting, reconciliations, month-end close and controls.",
+    "skills": [
+      "Financial reporting",
+      "Spreadsheets",
+      "Accounting standards"
+    ]
+  },
+  {
+    "name": "Auditor",
+    "description": "Tests financial statements, controls and evidence; external signing rights are licensed separately.",
+    "skills": [
+      "Audit",
+      "Ethics",
+      "Financial reporting"
+    ]
+  },
+  {
+    "name": "Tax Associate",
+    "description": "Prepares returns, research and compliance support under applicable tax law.",
+    "skills": [
+      "Taxation",
+      "Law",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Management Accountant",
+    "description": "Costing, budgeting, performance analysis and decision support.",
+    "skills": [
+      "Costing",
+      "Data analytics",
+      "Finance"
+    ]
+  },
+  {
+    "name": "Financial Analyst",
+    "description": "Models performance, valuation, forecasts and investment or business cases.",
+    "skills": [
+      "Finance",
+      "Data analytics",
+      "Spreadsheets"
+    ]
+  },
+  {
+    "name": "Risk Analyst",
+    "description": "Identifies, measures and monitors financial and operational risks.",
+    "skills": [
+      "Risk management",
+      "Quantitative methods",
+      "Data analytics"
+    ]
+  },
+  {
+    "name": "Internal Auditor",
+    "description": "Evaluates governance, risk and internal control inside organisations.",
+    "skills": [
+      "Audit",
+      "Risk management",
+      "Ethics"
+    ]
+  },
+  {
+    "name": "Compliance Specialist",
+    "description": "Monitors regulatory obligations, filings and governance processes.",
+    "skills": [
+      "Law",
+      "Ethics",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Finance Manager",
+    "description": "Leads reporting, planning, treasury or finance operations teams.",
+    "skills": [
+      "Finance",
+      "Financial reporting",
+      "Communication"
+    ]
+  }
+]

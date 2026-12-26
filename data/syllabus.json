@@ -1,0 +1,1442 @@
+[
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Final",
+    "paper": "Final - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Final",
+    "paper": "Final - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Final",
+    "paper": "Final - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "ca-india",
+    "course": "CA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Foundation",
+    "paper": "Foundation - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Foundation stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Intermediate",
+    "paper": "Intermediate - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Intermediate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Final",
+    "paper": "Final - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Final",
+    "paper": "Final - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Final",
+    "paper": "Final - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Final",
+    "paper": "Final - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Final stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cma-india",
+    "course": "CMA India",
+    "stage": "Practical training",
+    "paper": "Practical training - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Practical training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "CSEET",
+    "paper": "CSEET - Company law",
+    "topic": "Company law",
+    "summary": "Original summary: core concepts and applied problems in company law at CSEET stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "CSEET",
+    "paper": "CSEET - Securities law",
+    "topic": "Securities law",
+    "summary": "Original summary: core concepts and applied problems in securities law at CSEET stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "CSEET",
+    "paper": "CSEET - Governance and ethics",
+    "topic": "Governance and ethics",
+    "summary": "Original summary: core concepts and applied problems in governance and ethics at CSEET stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "CSEET",
+    "paper": "CSEET - Compliance",
+    "topic": "Compliance",
+    "summary": "Original summary: core concepts and applied problems in compliance at CSEET stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Executive",
+    "paper": "Executive - Company law",
+    "topic": "Company law",
+    "summary": "Original summary: core concepts and applied problems in company law at Executive stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Executive",
+    "paper": "Executive - Securities law",
+    "topic": "Securities law",
+    "summary": "Original summary: core concepts and applied problems in securities law at Executive stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Executive",
+    "paper": "Executive - Governance and ethics",
+    "topic": "Governance and ethics",
+    "summary": "Original summary: core concepts and applied problems in governance and ethics at Executive stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Executive",
+    "paper": "Executive - Compliance",
+    "topic": "Compliance",
+    "summary": "Original summary: core concepts and applied problems in compliance at Executive stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Professional",
+    "paper": "Professional - Company law",
+    "topic": "Company law",
+    "summary": "Original summary: core concepts and applied problems in company law at Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Professional",
+    "paper": "Professional - Securities law",
+    "topic": "Securities law",
+    "summary": "Original summary: core concepts and applied problems in securities law at Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Professional",
+    "paper": "Professional - Governance and ethics",
+    "topic": "Governance and ethics",
+    "summary": "Original summary: core concepts and applied problems in governance and ethics at Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Professional",
+    "paper": "Professional - Compliance",
+    "topic": "Compliance",
+    "summary": "Original summary: core concepts and applied problems in compliance at Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Training",
+    "paper": "Training - Company law",
+    "topic": "Company law",
+    "summary": "Original summary: core concepts and applied problems in company law at Training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Training",
+    "paper": "Training - Securities law",
+    "topic": "Securities law",
+    "summary": "Original summary: core concepts and applied problems in securities law at Training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Training",
+    "paper": "Training - Governance and ethics",
+    "topic": "Governance and ethics",
+    "summary": "Original summary: core concepts and applied problems in governance and ethics at Training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cs-india",
+    "course": "CS India",
+    "stage": "Training",
+    "paper": "Training - Compliance",
+    "topic": "Compliance",
+    "summary": "Original summary: core concepts and applied problems in compliance at Training stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Applied Knowledge",
+    "paper": "Applied Knowledge - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Applied Knowledge stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Applied Knowledge",
+    "paper": "Applied Knowledge - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Applied Knowledge stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Applied Knowledge",
+    "paper": "Applied Knowledge - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Applied Knowledge stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Applied Skills",
+    "paper": "Applied Skills - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Applied Skills stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Applied Skills",
+    "paper": "Applied Skills - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Applied Skills stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Applied Skills",
+    "paper": "Applied Skills - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Applied Skills stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Strategic Professional",
+    "paper": "Strategic Professional - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Strategic Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Strategic Professional",
+    "paper": "Strategic Professional - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Strategic Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "Strategic Professional",
+    "paper": "Strategic Professional - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Strategic Professional stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "PER",
+    "paper": "PER - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "PER",
+    "paper": "PER - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "acca",
+    "course": "ACCA",
+    "stage": "PER",
+    "paper": "PER - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Experience requirement",
+    "paper": "Experience requirement - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Experience requirement stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Experience requirement",
+    "paper": "Experience requirement - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Experience requirement stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Experience requirement",
+    "paper": "Experience requirement - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Experience requirement stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cma",
+    "course": "US CMA",
+    "stage": "Experience requirement",
+    "paper": "Experience requirement - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Experience requirement stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Core sections",
+    "paper": "Core sections - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Core sections stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Core sections",
+    "paper": "Core sections - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Core sections stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Core sections",
+    "paper": "Core sections - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Core sections stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Discipline section",
+    "paper": "Discipline section - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Discipline section stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Discipline section",
+    "paper": "Discipline section - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Discipline section stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Discipline section",
+    "paper": "Discipline section - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Discipline section stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Licensure experience/ethics",
+    "paper": "Licensure experience/ethics - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Licensure experience/ethics stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Licensure experience/ethics",
+    "paper": "Licensure experience/ethics - Accounting standards",
+    "topic": "Accounting standards",
+    "summary": "Original summary: core concepts and applied problems in accounting standards at Licensure experience/ethics stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "us-cpa",
+    "course": "US CPA",
+    "stage": "Licensure experience/ethics",
+    "paper": "Licensure experience/ethics - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Licensure experience/ethics stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level I",
+    "paper": "Level I - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Level I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level I",
+    "paper": "Level I - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Level I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level I",
+    "paper": "Level I - Economics",
+    "topic": "Economics",
+    "summary": "Original summary: core concepts and applied problems in economics at Level I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level I",
+    "paper": "Level I - Portfolio management",
+    "topic": "Portfolio management",
+    "summary": "Original summary: core concepts and applied problems in portfolio management at Level I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level I",
+    "paper": "Level I - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Level I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level II",
+    "paper": "Level II - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Level II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level II",
+    "paper": "Level II - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Level II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level II",
+    "paper": "Level II - Economics",
+    "topic": "Economics",
+    "summary": "Original summary: core concepts and applied problems in economics at Level II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level II",
+    "paper": "Level II - Portfolio management",
+    "topic": "Portfolio management",
+    "summary": "Original summary: core concepts and applied problems in portfolio management at Level II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level II",
+    "paper": "Level II - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Level II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level III",
+    "paper": "Level III - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Level III stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level III",
+    "paper": "Level III - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Level III stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level III",
+    "paper": "Level III - Economics",
+    "topic": "Economics",
+    "summary": "Original summary: core concepts and applied problems in economics at Level III stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level III",
+    "paper": "Level III - Portfolio management",
+    "topic": "Portfolio management",
+    "summary": "Original summary: core concepts and applied problems in portfolio management at Level III stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Level III",
+    "paper": "Level III - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Level III stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Work experience",
+    "paper": "Work experience - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Work experience",
+    "paper": "Work experience - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Work experience",
+    "paper": "Work experience - Economics",
+    "topic": "Economics",
+    "summary": "Original summary: core concepts and applied problems in economics at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Work experience",
+    "paper": "Work experience - Portfolio management",
+    "topic": "Portfolio management",
+    "summary": "Original summary: core concepts and applied problems in portfolio management at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cfa",
+    "course": "CFA",
+    "stage": "Work experience",
+    "paper": "Work experience - Financial reporting",
+    "topic": "Financial reporting",
+    "summary": "Original summary: core concepts and applied problems in financial reporting at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Governance and risk",
+    "topic": "Governance and risk",
+    "summary": "Original summary: core concepts and applied problems in governance and risk at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Internal control",
+    "topic": "Internal control",
+    "summary": "Original summary: core concepts and applied problems in internal control at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Audit practice",
+    "topic": "Audit practice",
+    "summary": "Original summary: core concepts and applied problems in audit practice at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 1",
+    "paper": "Part 1 - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Part 1 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Governance and risk",
+    "topic": "Governance and risk",
+    "summary": "Original summary: core concepts and applied problems in governance and risk at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Internal control",
+    "topic": "Internal control",
+    "summary": "Original summary: core concepts and applied problems in internal control at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Audit practice",
+    "topic": "Audit practice",
+    "summary": "Original summary: core concepts and applied problems in audit practice at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 2",
+    "paper": "Part 2 - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Part 2 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 3",
+    "paper": "Part 3 - Governance and risk",
+    "topic": "Governance and risk",
+    "summary": "Original summary: core concepts and applied problems in governance and risk at Part 3 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 3",
+    "paper": "Part 3 - Internal control",
+    "topic": "Internal control",
+    "summary": "Original summary: core concepts and applied problems in internal control at Part 3 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 3",
+    "paper": "Part 3 - Audit practice",
+    "topic": "Audit practice",
+    "summary": "Original summary: core concepts and applied problems in audit practice at Part 3 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cia",
+    "course": "CIA",
+    "stage": "Part 3",
+    "paper": "Part 3 - Ethics",
+    "topic": "Ethics",
+    "summary": "Original summary: core concepts and applied problems in ethics at Part 3 stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Certificate",
+    "paper": "Certificate - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Certificate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Certificate",
+    "paper": "Certificate - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Certificate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Certificate",
+    "paper": "Certificate - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Certificate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Certificate",
+    "paper": "Certificate - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Certificate stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Operational",
+    "paper": "Operational - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Operational stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Operational",
+    "paper": "Operational - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Operational stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Operational",
+    "paper": "Operational - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Operational stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Operational",
+    "paper": "Operational - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Operational stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Management",
+    "paper": "Management - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Management stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Management",
+    "paper": "Management - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Management stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Management",
+    "paper": "Management - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Management stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Management",
+    "paper": "Management - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Management stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Strategic",
+    "paper": "Strategic - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at Strategic stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Strategic",
+    "paper": "Strategic - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at Strategic stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Strategic",
+    "paper": "Strategic - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at Strategic stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "Strategic",
+    "paper": "Strategic - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at Strategic stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "PER",
+    "paper": "PER - Costing and performance",
+    "topic": "Costing and performance",
+    "summary": "Original summary: core concepts and applied problems in costing and performance at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "PER",
+    "paper": "PER - Budgeting",
+    "topic": "Budgeting",
+    "summary": "Original summary: core concepts and applied problems in budgeting at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "PER",
+    "paper": "PER - Financial strategy",
+    "topic": "Financial strategy",
+    "summary": "Original summary: core concepts and applied problems in financial strategy at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "cima",
+    "course": "CIMA/CGMA",
+    "stage": "PER",
+    "paper": "PER - Data analytics",
+    "topic": "Data analytics",
+    "summary": "Original summary: core concepts and applied problems in data analytics at PER stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part I",
+    "paper": "Part I - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Part I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part I",
+    "paper": "Part I - Market risk",
+    "topic": "Market risk",
+    "summary": "Original summary: core concepts and applied problems in market risk at Part I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part I",
+    "paper": "Part I - Credit risk",
+    "topic": "Credit risk",
+    "summary": "Original summary: core concepts and applied problems in credit risk at Part I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part I",
+    "paper": "Part I - Operational risk",
+    "topic": "Operational risk",
+    "summary": "Original summary: core concepts and applied problems in operational risk at Part I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part I",
+    "paper": "Part I - Valuation",
+    "topic": "Valuation",
+    "summary": "Original summary: core concepts and applied problems in valuation at Part I stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part II",
+    "paper": "Part II - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Part II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part II",
+    "paper": "Part II - Market risk",
+    "topic": "Market risk",
+    "summary": "Original summary: core concepts and applied problems in market risk at Part II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part II",
+    "paper": "Part II - Credit risk",
+    "topic": "Credit risk",
+    "summary": "Original summary: core concepts and applied problems in credit risk at Part II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part II",
+    "paper": "Part II - Operational risk",
+    "topic": "Operational risk",
+    "summary": "Original summary: core concepts and applied problems in operational risk at Part II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Part II",
+    "paper": "Part II - Valuation",
+    "topic": "Valuation",
+    "summary": "Original summary: core concepts and applied problems in valuation at Part II stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Work experience",
+    "paper": "Work experience - Quantitative methods",
+    "topic": "Quantitative methods",
+    "summary": "Original summary: core concepts and applied problems in quantitative methods at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Work experience",
+    "paper": "Work experience - Market risk",
+    "topic": "Market risk",
+    "summary": "Original summary: core concepts and applied problems in market risk at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Work experience",
+    "paper": "Work experience - Credit risk",
+    "topic": "Credit risk",
+    "summary": "Original summary: core concepts and applied problems in credit risk at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Work experience",
+    "paper": "Work experience - Operational risk",
+    "topic": "Operational risk",
+    "summary": "Original summary: core concepts and applied problems in operational risk at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  },
+  {
+    "course_id": "frm",
+    "course": "FRM",
+    "stage": "Work experience",
+    "paper": "Work experience - Valuation",
+    "topic": "Valuation",
+    "summary": "Original summary: core concepts and applied problems in valuation at Work experience stage. Confirm current syllabus on official site.",
+    "version": "Bundled illustrative v1",
+    "effective_date": "2026-12-26"
+  }
+]
